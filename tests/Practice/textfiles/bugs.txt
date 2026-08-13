@@ -1,0 +1,7 @@
+Login page crashes on wrong password
+Search results load slowly
+App freezes on checkout
+Button colour is slightly off
+Payment fails for international cards
+Tooltip text has a typo
+Dashboard does not load after login

@@ -1,0 +1,4 @@
+test_cases = ["login","search","logout"]
+Test1: Passed
+Test2: Failed
+Test3: Passed

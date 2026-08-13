@@ -1,0 +1,12 @@
+=== BUG REPORT ===
+[Critical] Login page crashes on wrong password
+[Normal] Search results load slowly
+[Critical] App freezes on checkout
+[Normal] Button colour is slightly off
+[Critical] Payment fails for international cards
+[Normal] Tooltip text has a typo
+[Critical] Dashboard does not load after login
+
+Total bugs: 7
+Critical bugs: 4
+Normal bugs: 3
