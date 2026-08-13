@@ -78,19 +78,3 @@ def test_multiple_posts_schema(base_url, post_id):
 
     assert response.status_code == 200
     validate(instance=data, schema=post_schema)
-
-
-def test_see_the_response(base_url):
-    response = requests.get(f"{base_url}/posts/1")
-    data = response.json()
-    
-    print("\n")
-    print("=== WHAT THE API RETURNED ===")
-    print("Status Code :", response.status_code)
-    print("userId      :", data["userId"])
-    print("id          :", data["id"])
-    print("title       :", data["title"])
-    print("body        :", data["body"][:50], "...")
-    print("=== END OF RESPONSE ===")
-    
-    assert response.status_code == 200
